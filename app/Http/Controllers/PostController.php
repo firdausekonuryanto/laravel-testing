@@ -57,11 +57,11 @@ class PostController extends Controller
         //
     }
 
-   // app/Http/Controllers/PostController.php
-public function destroy(Post $post)
-{
-    $post->delete(); // Soft deletes if SoftDeletes trait is on Post
+    // app/Http/Controllers/PostController.php
+    public function destroy(Post $post)
+    {
+        $post->delete(); // Soft deletes if SoftDeletes trait is on Post
 
-    return redirect()->route('posts.index')->with('status', 'Data berhasil dihapus.');
-}
+        return redirect()->route('posts.index')->with('status', 'Data berhasil dihapus.');
+    }
 }

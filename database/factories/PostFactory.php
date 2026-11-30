@@ -18,7 +18,7 @@ class PostFactory extends Factory
     public function definition(): array
     {
         return [
-            'konten' => fake()->words(3, true),
+            'konten' => fake()->sentence(),
         ];
     }
 }
